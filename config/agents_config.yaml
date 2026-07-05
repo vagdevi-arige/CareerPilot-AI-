@@ -1,0 +1,26 @@
+# Configuration for CareerPilot AI Agents
+
+resume_analyzer:
+  model: "gemini-2.5-flash"
+  temperature: 0.2
+  max_output_tokens: 2048
+
+roadmap_generator:
+  model: "gemini-2.5-flash"
+  temperature: 0.3
+  max_output_tokens: 2048
+
+dsa_prep:
+  model: "gemini-2.5-flash"
+  temperature: 0.2
+  max_output_tokens: 2048
+
+interview_prep:
+  model: "gemini-2.5-flash"
+  temperature: 0.7
+  max_output_tokens: 1024
+
+internship_recommender:
+  model: "gemini-2.5-flash"
+  temperature: 0.4
+  max_output_tokens: 1536
